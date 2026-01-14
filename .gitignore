@@ -1,0 +1,20 @@
+# R相关
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# 临时文件
+*.log
+*.aux
+*.out
+*.toc
+
+# 数据缓存
+.Rcache/
+*.rds
+*.rda
+
+# 部署生成
+docs/
+_site/
